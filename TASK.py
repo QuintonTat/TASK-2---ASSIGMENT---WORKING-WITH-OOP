@@ -1,4 +1,4 @@
-mport random
+import random
 from collections import deque
 
 
